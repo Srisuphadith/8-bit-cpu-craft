@@ -1,0 +1,47 @@
+# ===== Vivado generated files =====
+# โฟลเดอร์ที่ Vivado สร้างเอง (ใหญ่และสร้างใหม่ได้)
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.gen/
+*.ip_user_files/
+*.srcs/
+.Xil/
+NA/
+
+# ไฟล์ log / journal / backup
+*.jou
+*.log
+*.str
+*.backup.*
+*.wdb
+*.pb
+webtalk*
+vivado_pid*.zip
+usage_statistics_webtalk.*
+
+# ===== Simulation (xsim / ModelSim / GHDL) =====
+xsim.dir/
+work/
+transcript
+*.wlf
+*.vcd
+*.ghw
+*.o
+*.cf
+
+# ===== Output ที่ build ใหม่ได้ =====
+# ถ้าอยากแชร์ .bit ให้แนบใน GitHub Releases แทน
+*.bit
+*.bin
+*.ltx
+*.dcp
+
+# ===== OS / Editor =====
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.swp
+*~
