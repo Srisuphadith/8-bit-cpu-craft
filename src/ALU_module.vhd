@@ -17,11 +17,9 @@
 -- Additional Comments:
 -- 
 ----------------------------------------------------------------------------------
-
-
-library IEEE;
-use IEEE.STD_LOGIC_1164.ALL;
-use ieee.numeric_std.all;
+LIBRARY IEEE;
+USE IEEE.STD_LOGIC_1164.ALL;
+USE ieee.numeric_std.ALL;
 
 -- Uncomment the following library declaration if using
 -- arithmetic functions with Signed or Unsigned values
@@ -32,23 +30,23 @@ use ieee.numeric_std.all;
 --library UNISIM;
 --use UNISIM.VComponents.all;
 
-entity ALU_module is
-Port ( 
-    A : in unsigned  (7 downto 0);
-    B : in unsigned (7 downto 0);
-    R : out unsigned(15 downto 0);
-    S : in unsigned(1 downto 0)
-);
-end ALU_module;
+ENTITY ALU_module IS
+    PORT (
+        A : IN unsigned (7 DOWNTO 0);
+        B : IN unsigned (7 DOWNTO 0);
+        R : OUT unsigned(15 DOWNTO 0);
+        S : IN unsigned(1 DOWNTO 0)
+    );
+END ALU_module;
 
-architecture Behavioral of ALU_module is
+ARCHITECTURE Behavioral OF ALU_module IS
 
-begin
+BEGIN
 
-with S select
-    R <= resize(A, 16) + resize(B, 16) when "00",
-    resize(A, 16) - resize(B, 16) when "01",
-    A * B when "10",
-    resize(A / B, 16) when others;
+    WITH S SELECT
+        R <= resize(A, 16) + resize(B, 16) WHEN "00",
+        resize(A, 16) - resize(B, 16) WHEN "01",
+        A * B WHEN "10",
+        resize(A / B, 16) WHEN OTHERS;
 
-end Behavioral;
+END Behavioral;
